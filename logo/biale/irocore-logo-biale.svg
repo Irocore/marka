@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 31.0.1, SVG Export Plug-In . SVG Version: 9.03 Build 0)  -->
+<svg version="1.1" id="IROCORE_-_logo" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
+	 y="0px" viewBox="0 0 2000 666" enable-background="new 0 0 2000 666" xml:space="preserve">
+<g id="IROCORE">
+	<rect id="I" x="183" y="236" fill="#FFFFFF" width="66" height="194"/>
+	<path id="R-1" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M285,236h180c41.58,0,66,24.42,66,66v6
+		c0,36.352-18.665,59.588-51.144,64.856L537,430h-85l-56-56h-45v56h-66V236z M351,324h98c10.08,0,16-5.92,16-16v-6
+		c0-10.08-5.92-16-16-16h-98V324z"/>
+	<path id="O-1" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M555,302c0-41.58,24.42-66,66-66h114
+		c41.58,0,66,24.42,66,66v62c0,41.58-24.42,66-66,66H621c-41.58,0-66-24.42-66-66V302z M621,364c0,10.08,5.92,16,16,16h82
+		c10.08,0,16-5.92,16-16v-62c0-10.08-5.92-16-16-16h-82c-10.08,0-16,5.92-16,16V364z"/>
+	<path id="C" fill="#FFFFFF" d="M1045,236v50H907c-10.08,0-16,5.92-16,16v62c0,10.08,5.92,16,16,16h138v50H891
+		c-41.58,0-66-24.42-66-66v-62c0-41.58,24.42-66,66-66H1045z"/>
+	<path id="O-2" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M1063,302c0-41.58,24.42-66,66-66h114
+		c41.58,0,66,24.42,66,66v62c0,41.58-24.42,66-66,66h-114c-41.58,0-66-24.42-66-66V302z M1129,364c0,10.08,5.92,16,16,16h82
+		c10.08,0,16-5.92,16-16v-62c0-10.08-5.92-16-16-16h-82c-10.08,0-16,5.92-16,16V364z"/>
+	<path id="R-2" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M1333,236h180c41.58,0,66,24.42,66,66v6
+		c0,36.352-18.665,59.588-51.144,64.856L1585,430h-85l-56-56h-45v56h-66V236z M1399,324h98c10.08,0,16-5.92,16-16v-6
+		c0-10.08-5.92-16-16-16h-98V324z"/>
+	<polygon id="E" fill="#FFFFFF" points="1609,310 1809,310 1809,356 1675,356 1675,380 1817,380 1817,430 1609,430 	"/>
+	<rect id="E-pasek" x="1609" y="236" fill="#FF7700" width="208" height="50"/>
+</g>
+</svg>
